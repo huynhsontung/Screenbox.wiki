@@ -8,6 +8,8 @@ To build Screenbox, you will need [Visual Studio 2022](https://visualstudio.micr
 
 ![Windows SDK](https://github.com/user-attachments/assets/d42dbcde-b1fc-4570-9154-d2d5842ca448)
 
+If you are using Windows 11 and this your first time deploying a UWP app on your machine, you may need to enable the developer mode in the Settings as well. See [Enable your device for development](https://learn.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development) for details.
+
 ## Project architecture
 
 ### Universal Windows Platform (UWP)
