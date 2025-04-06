@@ -2,9 +2,11 @@ This page provides an overview of the project and how to get started as a contri
 
 ## Set up your development environment
 
-To build Screenbox, you will need [Visual Studio 2022](https://visualstudio.microsoft.com/) with the **Windows application development** workload selected.
+To build Screenbox, you will need [Visual Studio 2022](https://visualstudio.microsoft.com/) with the **Windows application development** workload selected. On the side panel, make sure the latest version of Windows SDK (at the time of writing Windows 11 SDK 10.0.22621) and **Universal Windows Platform tools** are selected. After installing, clone the project and open it by opening `Screenbox.sln` in the repo root. You can now build the app. Visual Studio will let you know if you need to install anything extra in the Solution Explorer panel.
 
 ![Windows application development workload](https://github.com/user-attachments/assets/a8b022f8-1223-45d6-b625-99e094de60a2)
+
+![Windows SDK](https://github.com/user-attachments/assets/d42dbcde-b1fc-4570-9154-d2d5842ca448)
 
 ## Project architecture
 
